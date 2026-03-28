@@ -25,5 +25,3 @@ This project focuses on extracting and processing data from PDF documents using 
 ## 🚀 Outcome
 Developed a pipeline to transform unstructured PDF data into structured format, enabling efficient analysis and data utilization.
 
-## 📁 File
-- `pdf_parsing.ipynb`
